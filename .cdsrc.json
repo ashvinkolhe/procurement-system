@@ -1,0 +1,18 @@
+{
+  "requires": {
+    "db": {
+      "kind": "sqlite",
+      "credentials": { "database": "db/procurement.db" }
+    },
+    "auth": {
+      "kind": "mocked",
+      "users": {
+        "alice": { "password": "alice", "roles": ["Employee"],       "ID": "alice" },
+        "bob":   { "password": "bob",   "roles": ["Manager"],        "ID": "bob"   },
+        "carol": { "password": "carol", "roles": ["SeniorManager"],  "ID": "carol" },
+        "dave":  { "password": "dave",  "roles": ["InventoryAdmin"], "ID": "dave"  }
+      }
+    }
+  },
+  "log": { "levels": { "sql": "debug" } }
+}

@@ -1,0 +1,26 @@
+{
+  "name": "procurement-system",
+  "version": "1.0.0",
+  "description": "SAP BTP full-stack procurement and inventory system",
+  "dependencies": {
+    "@cap-js/sqlite": "^2.4.0",
+    "@sap/cds": "^9.9.1",
+    "@sap/xssec": "^3",
+    "express": "^4",
+    "passport": "^0"
+  },
+  "devDependencies": {
+    "@sap/cds-dk": "^9.9.0",
+    "sqlite3": "^5.1.7"
+  },
+  "scripts": {
+    "start": "cds-serve",
+    "watch": "cds watch",
+    "build": "cds build --production",
+    "test": "jest --passWithNoTests",
+    "lint": "cds lint"
+  },
+  "jest": {
+    "testEnvironment": "node"
+  }
+}
