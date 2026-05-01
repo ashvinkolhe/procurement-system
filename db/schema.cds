@@ -50,7 +50,7 @@ entity PurchaseRequests : cuid, managed {
   // Composition: ApprovalLogs BELONG to this request
   // Cascade delete: deleting PurchaseRequest also deletes its logs
   approvalLogs : Composition of many ApprovalLogs
-                   on approvalLogs.request = $self;
+  on approvalLogs.request = $self;
 }
 
 
